@@ -2902,11 +2902,11 @@
     "name": "会话浮窗",
     "nameEn": "Session Overlay",
     "author": "Wingless325",
-    "description": "仅支持 Windows 版 DeepSeek Harness 桌面端。最小化时显示进度条，展开可查看思考、工具调用和待授权请求，并直接发消息。本机缺少可用的 Electron 时，首次运行会下载约 150 MB（解压约 350 MB），也可复用已有运行时。",
+    "description": "仅支持 Windows 版 DeepSeek Harness 桌面端（DSH >=0.3.0-rc.1，Node >=24.22.3）。最小化时显示进度条，展开可查看思考、工具调用和待授权请求，并直接发消息。本机缺少可用的 Electron 时，首次运行会下载约 150 MB（解压约 350 MB），也可复用已有运行时。",
     "descriptionEn": "Requires DeepSeek Harness Desktop on Windows. A progress bar appears when DSH is minimized. Expand it to view reasoning, tool calls and pending approvals or to send a message. The first run downloads approximately 150 MB (about 350 MB unpacked) and reuses an existing runtime when available if a compatible Electron runtime is unavailable.",
     "repo": "https://github.com/Wingless325/dsh-session-overlay",
     "npm": "dsh-session-overlay",
-    "version": "0.1.12",
+    "version": "0.1.19",
     "category": "ui",
     "subcategory": "panel"
   },
