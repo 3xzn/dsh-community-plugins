@@ -3608,6 +3608,19 @@
     "version": "1.11.1"
   },
   {
+    "id": "gaussian-dsh-plugin",
+    "name": "Gaussian 16 计算化学助手",
+    "nameEn": "Gaussian 16 DSH Plugin",
+    "author": "yangdw2024",
+    "description": "跨平台 Gaussian 16 量化计算插件：支持 SMILES 转 3D（RDKit）、输入生成、预检与人工审批闭环提交、日志解析、gp doctor 环境诊断及 Multiwfn/VMD 后处理。需自备 Python 3.10+ 依赖（pip install -r requirements.txt）与合法安装的 Gaussian 16 / Multiwfn 3.8 / VMD。",
+    "descriptionEn": "Cross-platform DSH plugin for Gaussian 16: SMILES-to-3D (RDKit), input generation, preflight/approval-gated submission, log parsing, gp doctor diagnostics, and Multiwfn/VMD post-processing. Requires local Python 3.10+ deps (pip install -r requirements.txt) and user-licensed Gaussian 16 / Multiwfn 3.8 / VMD.",
+    "repo": "https://github.com/yangdw2024/gaussian-dsh-plugin",
+    "npm": "@yangdw2024/gp",
+    "version": "0.8.2",
+    "category": "tools",
+    "subcategory": "dev"
+  },
+  {
     "id": "hpc-quantchem-workflow",
     "name": "SSH 超算量化与光电工作流",
     "nameEn": "HPC QuantChem Workflow",
