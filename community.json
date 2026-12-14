@@ -3734,5 +3734,18 @@
     "repo": "https://github.com/wang-bool/travel-story-dsh",
     "category": "agent",
     "subcategory": "preset"
+  },
+  {
+    "id": "wbot-lab",
+    "name": "W-BOT Lab 聊天情报工作台",
+    "nameEn": "W-BOT Lab Chat Intelligence",
+    "author": "yangdw2024",
+    "description": "面向 DSH 的聊天情报分析技能包：安装后自动注册 wbot-chat-intel 技能；配合本机 Python 3.10+ 手动配置可运行本地工作台与 26 工具 stdio MCP 服务，支持官方导出（CSV/JSON/TXT/HTML、Telegram/Discord/Slack/GitHub/Markdown）及带 SSRF 防护的 Web/RSS 抓取、混合语义检索与 Bug/待办看板（不含微信进程内存读密钥模块）。",
+    "descriptionEn": "Chat intelligence skill bundle for DSH: registers the wbot-chat-intel skill; pairs with manually configured local Python 3.10+ to run the workbench and 26-tool stdio MCP server over official exports (CSV/JSON/TXT/HTML, Telegram/Discord/Slack/GitHub/Markdown) and SSRF-guarded Web/RSS feeds, hybrid semantic search, and Bug/TODO kanban (no process-memory key extraction bundled).",
+    "repo": "https://github.com/yangdw2024/wbot-lab",
+    "npm": "@yangdw2024/wbot-lab",
+    "version": "1.1.1",
+    "category": "knowledge",
+    "subcategory": "qa"
   }
 ]
