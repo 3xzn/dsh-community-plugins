@@ -2963,6 +2963,19 @@
     "subcategory": "panel"
   },
   {
+    "id": "dsh-silkline",
+    "name": "丝鸢 Silkline 移动远程控制",
+    "nameEn": "DSH Silkline",
+    "author": "yangdw2024",
+    "description": "面向 DSH 的移动端 PWA 与 IM 远程控制插件：支持桌面与手机双端并发审批与提问竞速、Fetch SSE + AES-256-GCM 端到端加密传输、工作区只读 Git Diff 审阅、远程会话/模型/权限切换，支持 Bark、Telegram Bot、飞书（需配置 Token/签名验签）及企业微信单向 Markdown 推送；可选依赖 git、cloudflared 或 tailscale。",
+    "descriptionEn": "Mobile PWA and IM remote control for DSH: concurrent desktop/mobile approval and question race, AES-256-GCM E2EE v2 over Fetch SSE, read-only workspace git diff review, remote session/model/permission switching, plus Bark, Telegram Bot, signed Feishu cards, and one-way WeCom Markdown push; optional git, cloudflared, or tailscale CLI.",
+    "repo": "https://github.com/yangdw2024/dsh-silkline",
+    "npm": "dsh-silkline",
+    "version": "0.3.3",
+    "category": "integration",
+    "subcategory": "remote"
+  },
+  {
     "id": "dsh-site-log-check",
     "name": "监理日志核对",
     "nameEn": "Supervision Log Check",
