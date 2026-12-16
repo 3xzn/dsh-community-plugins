@@ -3707,7 +3707,7 @@
     "descriptionEn": "Groups the sessions that hand off to each other into one chain in the DSH sidebar: chain detection from the handoff prompt, per-session numbering, in-place rename, search with drag and multi-select re-chaining, pinning and archiving, and a per-session context and request readout. Each chain shows only its 5 most recent sessions by default (configurable 0-50; 0 shows all) and folds the older ones into a single clickable row - folding is not archiving. Auto-handoff, voice announcements and workspace folding are off by default and must be enabled in settings; numbering rewrites existing session titles, asks for confirmation the first time, and is not reverted by uninstalling the plugin - the panel has a restore-all-original-titles action.",
     "repo": "https://github.com/HildebrandYu/dsh-session-chains",
     "npm": "session-chains",
-    "version": "0.3.0",
+    "version": "0.3.1",
     "category": "tools",
     "subcategory": "context"
   },
