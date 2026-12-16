@@ -3629,7 +3629,7 @@
     "descriptionEn": "Cross-platform DSH plugin for Gaussian 16: SMILES-to-3D (RDKit), input generation, preflight/approval-gated submission, log parsing, gp doctor diagnostics, and Multiwfn/VMD post-processing. Requires local Python 3.10+ deps (pip install -r requirements.txt) and user-licensed Gaussian 16 / Multiwfn 3.8 / VMD.",
     "repo": "https://github.com/yangdw2024/gaussian-dsh-plugin",
     "npm": "@yangdw2024/gp",
-    "version": "0.8.2",
+    "version": "0.9.3",
     "category": "tools",
     "subcategory": "dev"
   },
@@ -3757,7 +3757,7 @@
     "descriptionEn": "Chat intelligence skill bundle for DSH: registers the wbot-chat-intel skill; pairs with manually configured local Python 3.10+ to run the workbench and 26-tool stdio MCP server over official exports (CSV/JSON/TXT/HTML, Telegram/Discord/Slack/GitHub/Markdown) and SSRF-guarded Web/RSS feeds, hybrid semantic search, and Bug/TODO kanban (no process-memory key extraction bundled).",
     "repo": "https://github.com/yangdw2024/wbot-lab",
     "npm": "@yangdw2024/wbot-lab",
-    "version": "1.1.1",
+    "version": "1.2.0",
     "category": "knowledge",
     "subcategory": "qa"
   }
