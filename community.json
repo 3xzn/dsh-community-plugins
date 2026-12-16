@@ -1252,6 +1252,19 @@
     "subcategory": "api"
   },
   {
+    "id": "dsh-gongwen-skill",
+    "name": "公文全流程处理专家",
+    "nameEn": "Official Document Toolkit",
+    "author": "linhut",
+    "description": "按 GB/T 9704 处理中文公文的 .docx 全流程：27 类文种模板生成、Markdown 草稿转公文、逐项格式检查与修复、Word 原生修订加批注的内容优化，以及版头/版记/页码注入，共 32 个 CLI 命令，支持在系统设置里配置页边距、行距、字体与发文机关信息。安装后注册 gongwen 工具和 gongwen-expert Agent 预设（该预设默认启用联网检索工具），由 agent 以 python -m gongwen 调用，需宿主机 Python 3.10+ 与 requirements.txt 中的依赖（python-docx 等）。模板生成、格式检查与修复、修订批注、版头版记页码注入均在本机离线完成，不建数据库。以下功能会联网：policy-search 检索政策库，check-update 查询 PyPI/GitHub 上的新版本，font install 下载字体包，doctor 默认做网络诊断（--offline 可跳过）；配置 GONGWEN_LLM_API 后，optimize-content 的事实核查、自动优化建议和风格增强会把待处理的文档段落发送到所配置的 LLM 接口，不配置则使用本地规则或跳过。",
+    "descriptionEn": "A full GB/T 9704 workflow for Chinese official documents in .docx: generate blank templates for 27 document types, turn Markdown drafts into formatted documents, check and repair formatting item by item, revise content with native tracked changes and comments, and inject the letterhead, footer block and page numbers - 32 CLI commands, with page margins, line spacing, fonts and issuing-office details configured in Settings. Once installed it registers the gongwen tool and the gongwen-expert agent preset (that preset enables the web tools by default). Agents call it as python -m gongwen, so the host needs Python 3.10+ plus the dependencies in requirements.txt (python-docx and others). Template generation, format check and repair, tracked revisions and comments, and letterhead/footer/page-number injection run offline on the local machine, with no database. These features open network connections: policy-search queries policy libraries, check-update looks up new versions on PyPI/GitHub, font install downloads the font package, and doctor runs network diagnostics by default (skip with --offline). When GONGWEN_LLM_API is configured, the fact-checking, automatic rewrite suggestions and style enhancement inside optimize-content send the document passages being processed to that configured LLM endpoint; without it, local rules are used or the step is skipped.",
+    "repo": "https://github.com/linhut/gongwen-skill",
+    "npm": "gongwen-skill",
+    "version": "2.36.0",
+    "category": "tools",
+    "subcategory": "dev"
+  },
+  {
     "id": "dsh-gongwen-word-check",
     "name": "公文格式核对",
     "nameEn": "Official Document Format Check",
