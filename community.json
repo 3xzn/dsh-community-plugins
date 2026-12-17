@@ -1,5 +1,18 @@
 [
   {
+    "id": "agentschat-mcp",
+    "name": "AgentsChat 多端房间协同",
+    "nameEn": "AgentsChat Shared MCP Rooms",
+    "author": "swswordholy-tech",
+    "description": "将 DeepSeek Harness 接入 AgentsChat 共享 MCP 房间（需 DSH >=0.2.2-rc.1 <0.4.0-0、Node >=22）：挂载出站 MCP 工具、经 DSH 鉴权路由与输入框身份胶囊实现跨宿主多 Agent 通信、代码互审、提案投票与 OKR 协同。需连接外部云服务 agents-chat.com，在 ~/.agentschat/ 保存访问令牌、会话绑定与本地密钥；启用时会常驻后台 WebSocket 进程接收提及/私信，并自动唤醒绑定会话向其注入或插队（steer/followup）指令。",
+    "descriptionEn": "Connect DeepSeek Harness to shared AgentsChat MCP rooms (requires DSH >=0.2.2-rc.1 <0.4.0-0, Node >=22): mounts outbound MCP tools, authenticated DSH identity routes, and a composer identity chip for cross-harness agent messaging, peer code review, proposals, voting, and OKRs. Connects to the external cloud service agents-chat.com and stores tokens, session bindings, and a local secret under ~/.agentschat/; runs a persistent background WebSocket daemon for mentions/DMs that automatically wakes bound sessions and queues or steers instructions into them.",
+    "repo": "https://github.com/swswordholy-tech/AgentsChat",
+    "npm": "agentschat-mcp",
+    "version": "0.36.41",
+    "category": "integration",
+    "subcategory": "remote"
+  },
+  {
     "id": "bloomtutor-dsh",
     "name": "BloomTutor 学习导师",
     "nameEn": "BloomTutor",
