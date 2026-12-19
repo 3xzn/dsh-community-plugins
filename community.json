@@ -1987,6 +1987,17 @@
     "subcategory": "net"
   },
   {
+    "id": "dsh-next-hint",
+    "name": "下一句建议",
+    "nameEn": "Next Hint",
+    "author": "xiaoshenming",
+    "description": "回合结束后在空的输入框里以灰字推荐下一句（最多三条候选）：文字流式浮出，Tab 把当前一条填入草稿、绝不自动发送，Esc 收起，Alt+↑/↓ 切换候选。",
+    "descriptionEn": "Suggests up to three next messages as ghost text in the empty composer after a turn settles: text streams in, Tab inserts the shown candidate into the draft without sending, Esc dismisses it, Alt+Up/Down cycles candidates.",
+    "repo": "https://github.com/xiaoshenming/dsh-next-hint",
+    "category": "ui",
+    "subcategory": "chat"
+  },
+  {
     "id": "dsh-notebook-capture",
     "name": "Notebook 复现采集",
     "nameEn": "Notebook Capture",
