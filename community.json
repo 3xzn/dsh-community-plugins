@@ -3000,6 +3000,17 @@
     "subcategory": "access"
   },
   {
+    "id": "dsh-shipcheck",
+    "name": "Shipcheck 交付验收",
+    "nameEn": "Shipcheck Release Check",
+    "author": "guo6x",
+    "description": "交付前先拿证据的前端验收插件：5 个 shipcheck_* 工具覆盖单页检查、1-20 路由验收矩阵、有界用户流程、命名基线与历史；用真实浏览器保存截图、结构化基线和可复现的 JSON 报告，不修改被测项目，也不替你忽略失败项。前置条件：需先在同一 DSH profile 安装 github:guo6x/dsh-pilot（勿用 npm 同名包 dsh-pilot，其为另一作者的不兼容包），宿主机需 Node >= 22 并装有 Edge/Chrome；未预装 dsh-pilot 时除 shipcheck_history 外的 4 个工具与面板运行操作均会报错。Web 面板接口仅限本机回环同源访问。",
+    "descriptionEn": "Evidence-first frontend release checks for DSH: five shipcheck_* tools cover single-page checks, a 1-20 route acceptance matrix, bounded user flows, named baselines and history; a real browser saves screenshots, structural baselines and reproducible JSON reports. It never edits the inspected project and never dismisses a failure for you. Prerequisites: install github:guo6x/dsh-pilot in the same DSH profile first (the npm package named dsh-pilot is an incompatible package from another author), with Node >= 22 and a local Edge/Chrome browser on the DSH host; without dsh-pilot only shipcheck_history works and the other four tools and panel run actions fail. The Web panel API serves loopback same-origin requests only.",
+    "repo": "https://github.com/guo6x/dsh-shipcheck",
+    "category": "tools",
+    "subcategory": "dev"
+  },
+  {
     "id": "dsh-sidebar-suite",
     "name": "侧栏布局套件",
     "nameEn": "Sidebar Suite",
