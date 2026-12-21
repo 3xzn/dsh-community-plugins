@@ -2443,6 +2443,16 @@
     "subcategory": "panel"
   },
   {
+    "id": "dsh-plugin-tongkuan",
+    "name": "同款 · AI 创作参考",
+    "nameEn": "YesThis Creative References",
+    "author": "yes-this-app",
+    "description": "在 DSH 中按主题查找作品、工具和技能，把参考作品改写成海报、演示文稿或短片的制作说明。按需从 tongkuan.app 获取公开目录，在本地匹配查询；离线时使用缓存或内置数据。生成成品需另用相应工具，可能收费。",
+    "descriptionEn": "Find projects, tools and skills in DSH and adapt examples into briefs for posters, slides or short videos. Fetches the public catalog from tongkuan.app on demand and matches queries locally. Falls back to cached or bundled data offline. Final production uses separate tools that may charge fees.",
+    "repo": "https://github.com/yes-this-app/dsh-plugin-tongkuan",
+    "category": "utility"
+  },
+  {
     "id": "dsh-plugin-upgrader",
     "name": "插件版本升级",
     "nameEn": "Plugin Version Upgrader",
