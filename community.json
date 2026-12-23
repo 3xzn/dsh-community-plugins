@@ -1479,7 +1479,9 @@
     "descriptionEn": "Adds an Inquiry learning preset and a local question library to DeepSeek Harness: keep original replies, explanations and grounds by question, and resume your own attempts across sessions. Includes a learning view, an offline atlas and a read-only dsh-Go native panel.",
     "repo": "https://github.com/3xzn/dsh-inquiry",
     "category": "agent",
-    "subcategory": "preset"
+    "subcategory": "preset",
+    "npm": "dsh-inquiry",
+    "version": "1.6.0"
   },
   {
     "id": "dsh-invoice-ledger",
