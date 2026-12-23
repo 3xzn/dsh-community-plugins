@@ -1471,6 +1471,17 @@
     "subcategory": "qa"
   },
   {
+    "id": "dsh-inquiry",
+    "name": "问学",
+    "nameEn": "Inquiry",
+    "author": "3xzn",
+    "description": "给 DeepSeek Harness 加一个求索模式学习预设与本地疑问库：按疑问保存原话、解释与根据，跨会话接着自己的尝试学。带学习视图、离线图谱与只读的 dsh-Go 原生面板。",
+    "descriptionEn": "Adds an Inquiry learning preset and a local question library to DeepSeek Harness: keep original replies, explanations and grounds by question, and resume your own attempts across sessions. Includes a learning view, an offline atlas and a read-only dsh-Go native panel.",
+    "repo": "https://github.com/3xzn/dsh-inquiry",
+    "category": "agent",
+    "subcategory": "preset"
+  },
+  {
     "id": "dsh-invoice-ledger",
     "name": "发票台账核对",
     "nameEn": "Invoice Ledger Check",
