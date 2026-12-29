@@ -2026,6 +2026,19 @@
     "subcategory": "net"
   },
   {
+    "id": "dsh-muse-code",
+    "name": "Muse Code 订阅",
+    "nameEn": "Muse Code",
+    "author": "TheStreamCode",
+    "description": "将 Meta 的 Muse Code 订阅接入 DeepSeek Harness：声明内置 Meta 模型提供方路由并同步账号模型列表，新增 Muse Code OAuth 设置页与 /muse-login 设备码登录命令，无需手动复制密钥，并通过本机回环适配器改写冲突的工具名以兼容 Meta 客户端限制。前置条件：需要已开通 Muse Code 订阅的 Meta 账号；推理经仅本机可访问的回环端口（127.0.0.1）转发至 api.meta.ai。非官方实验性插件：Meta 条款限定订阅凭据仅用于 Muse Code 客户端，改写请求可能违反其条款并导致账号或凭据被限制、暂停或撤销，请自行评估风险。",
+    "descriptionEn": "Connects Meta's Muse Code subscription to DeepSeek Harness: declares the shipped Meta provider route, syncs the account model catalog, and adds the Muse Code OAuth settings page and /muse-login device-code sign-in command with no manual key copying, using a local loopback adapter that renames colliding tool declarations to satisfy Meta's client gate. Prerequisites: a Meta account with an active Muse Code subscription; inference is relayed via a local-only loopback port (127.0.0.1) to api.meta.ai. Unofficial and experimental: Meta's terms restrict this credential to the Muse Code client, so request reshaping may violate Meta's terms and lead to account or credential restriction, suspension, or revocation at your own risk.",
+    "repo": "https://github.com/TheStreamCode/dsh-muse-code",
+    "npm": "@thestreamcode/dsh-muse-code",
+    "version": "0.5.0",
+    "category": "integration",
+    "subcategory": "external-ai"
+  },
+  {
     "id": "dsh-net-hub",
     "name": "网络中枢 Net Hub",
     "nameEn": "DSH Net Hub",
