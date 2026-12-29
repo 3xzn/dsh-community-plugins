@@ -1591,7 +1591,7 @@
     "category": "agent",
     "subcategory": "preset",
     "npm": "dsh-inquiry",
-    "version": "2.0.0"
+    "version": "2.0.2"
   },
   {
     "id": "dsh-invoice-ledger",
