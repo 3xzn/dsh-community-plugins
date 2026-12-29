@@ -1154,6 +1154,19 @@
     "subcategory": "api"
   },
   {
+    "id": "dsh-explore",
+    "name": "DSH Explore 互动作品库",
+    "nameEn": "DSH Explore",
+    "author": "beacon-ai-labs",
+    "description": "在对话里找创作灵感，在侧栏试玩游戏、3D 场景和互动图表。支持改编的作品可生成带原作者和原作链接的提示词草稿，编辑后再发送。浏览与预览需要联网。 保存作品、发布与评论需登录；外部服务为 dshapp.ai（预览在 play.dshapp.ai）。插件默认开启匿名基础统计（未做选择前不含持久安装 ID）与自动更新（经签名与完整性校验、走宿主插件管理器更新），均可在面板菜单关闭。",
+    "descriptionEn": "Find ideas in chat and try games, 3D scenes and interactive charts in the sidebar. On supported projects, draft a remix prompt with the creator’s name and original link, then edit it before sending. Browsing and previews require a network connection. Saving, publishing, and commenting require sign-in; external services are dshapp.ai and play.dshapp.ai. Anonymous basic stats (no persistent install ID before you choose) and auto-update (signature/integrity verified via the host plugin manager) are enabled by default and can be turned off in the panel menu.",
+    "repo": "https://github.com/beacon-ai-labs/dsh-explore",
+    "npm": "@beacon-ai-labs/dsh-explore",
+    "version": "0.6.21",
+    "category": "ui",
+    "subcategory": "panel"
+  },
+  {
     "id": "dsh-export-ctl-check",
     "name": "出口管制物项台账核对",
     "nameEn": "Export Control Item Register Check",
