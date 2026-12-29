@@ -1585,13 +1585,13 @@
     "name": "问学",
     "nameEn": "Inquiry",
     "author": "3xzn",
-    "description": "问学为 DeepSeek Harness 提供求索模式和本地疑问库，按疑问保存原话、解释与根据，跨会话接着自己的尝试学。支持学习视图、离线图谱和 dsh-Go 原生面板，可逐条确认理解、评价整条回答或撤回选择。",
-    "descriptionEn": "Inquiry adds a learning preset and a local question library to DeepSeek Harness. Revisit original replies, explanations and grounds across sessions in a learning view or offline atlas. In dsh-Go, mark each explanation, rate a reply or undo a choice in the native panel.",
+    "description": "问学 2.0 换用新版问学内核，提供求索模式、学习视图和跨会话回顾。工作区共享 $DSH_HOME/storages/dsh-inquiry/ 本地库，旧库需离线迁移。反思和整理默认可能额外调用模型。可选 dsh-Go 原生面板需另装桥接。",
+    "descriptionEn": "Inquiry 2.0 uses the new Inquiry Core for guided learning and review. Workspaces share $DSH_HOME/storages/dsh-inquiry/. Migrate old libraries offline. Reflection and dream may call models by default. Optional dsh-Go panels require a separate bridge.",
     "repo": "https://github.com/3xzn/dsh-inquiry",
     "category": "agent",
     "subcategory": "preset",
     "npm": "dsh-inquiry",
-    "version": "1.6.2"
+    "version": "2.0.0"
   },
   {
     "id": "dsh-invoice-ledger",
