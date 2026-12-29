@@ -2933,6 +2933,19 @@
     "subcategory": "dev"
   },
   {
+    "id": "dsh-search",
+    "name": "Quick Search 网页搜索",
+    "nameEn": "Quick Search",
+    "author": "TheStreamCode",
+    "description": "免费优先的网页搜索：注册搜索源 quick-search 供内置 web_search 使用（安装后需在 Web 搜索设置中选择该搜索源，web_fetch 仍使用内置 http 抓取）；优先使用已配置密钥的 Exa、Tavily、Brave 或百度千帆，无密钥时回退到免密钥的 DuckDuckGo Lite 与 Bing；侧边栏页面可查看引擎顺序并在凭据中心保存或删除密钥，另附时间筛选搜索 quick_search、天气 weather（Open-Meteo）与学术引用 scholar（OpenAlex）工具。",
+    "descriptionEn": "Free-first web search: registers the quick-search provider for built-in web_search (select it in Web search settings after install; web_fetch stays on the built-in http fetch provider), trying Exa, Tavily, Brave or Baidu Qianfan first when their keys are configured, then falling back to keyless DuckDuckGo Lite and Bing; a Quick Search sidebar page shows engine order and saves or removes keys in the credential center, plus time-filtered quick_search, weather (Open-Meteo) and scholar citation (OpenAlex) tools.",
+    "repo": "https://github.com/TheStreamCode/dsh-search",
+    "npm": "@thestreamcode/dsh-search",
+    "version": "1.3.0",
+    "category": "tools",
+    "subcategory": "api"
+  },
+  {
     "id": "dsh-security-pack",
     "name": "插件安全技能包与门禁",
     "nameEn": "Plugin Security Pack & Gate",
