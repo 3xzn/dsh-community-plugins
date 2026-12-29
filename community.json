@@ -3443,6 +3443,19 @@
     "subcategory": "api"
   },
   {
+    "id": "dsh-translator",
+    "name": "翻译",
+    "nameEn": "Translator",
+    "author": "TheStreamCode",
+    "description": "独立侧边栏多语言翻译页：从 187 种语言中选择输入与输出语言，由当前默认聊天模型流式翻译，默认中译英；历史记录仅保存在 Host 内存中并滚动覆盖，不使用智能体预设、工具或会话日志。",
+    "descriptionEn": "Standalone multilingual translation page in the sidebar: choose input and output languages from 187 options and get streaming translations from the active default chat model, Chinese to English by default; history stays in Host memory with a bounded rolling window, with no agent preset, tools or session log.",
+    "repo": "https://github.com/TheStreamCode/dsh-translator",
+    "npm": "@thestreamcode/dsh-translator",
+    "version": "1.3.0",
+    "category": "tools",
+    "subcategory": "api"
+  },
+  {
     "id": "dsh-travel-recon",
     "name": "差旅费用核对",
     "nameEn": "Travel Expense Recon",
