@@ -115,6 +115,19 @@
     "subcategory": "render"
   },
   {
+    "id": "dsh-abyssal-whale",
+    "name": "深渊鲸鱼",
+    "nameEn": "Abyssal Whale",
+    "author": "TheStreamCode",
+    "description": "随外观设置切换的静态像素风主题：深色采用纯黑 OLED 表面与发光鲸鱼场景，浅色以暖色低眩光纸墨呈现同一画面；提供鲸尾聊天背景、柔和输入框光晕与超宽屏布局，不修改系统的浅色/深色/跟随选择。",
+    "descriptionEn": "Static pixel-art theme that follows the Appearance setting: dark keeps true-black OLED surfaces with a luminous whale scene, while light prints the same artwork as ink on warm, low-glare paper; adds a whale-tail chat backdrop, soft composer halo and ultrawide layouts without changing the Light, Dark or System choice.",
+    "repo": "https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale",
+    "npm": "@thestreamcode/dsh-abyssal-whale",
+    "version": "1.9.0",
+    "category": "ui",
+    "subcategory": "render"
+  },
+  {
     "id": "dsh-agent-lines",
     "name": "角色线",
     "nameEn": "Agent Lines",
