@@ -690,6 +690,19 @@
     "subcategory": "dev"
   },
   {
+    "id": "dsh-codex-style",
+    "name": "Codex Style 外观工作室",
+    "nameEn": "Codex Style Appearance Studio",
+    "author": "ziyingzhishang",
+    "description": "声明兼容基线 >=0.3.0-rc.3（默认向前兼容后续 DSH 版本，不再设置上界或逐一枚举 0.4 预发布；0.2.x 不支持，Windows/Linux 未验证；该基线不代表对每个未来版本的功能认证，真实宿主 DOM 契约破坏时由现有签名门控降级并保留自检与审计）。对本机 DSH 0.4.0-alpha.2 桌面构建的只读审计为 57/57 上游类名、17/17 属性锚点命中；官方 npm 0.3.0-rc.3 包为 56/57（唯一缺项是该版本不包含的消息反馈按钮类），0.3.0-rc.4 与 0.4.0-alpha.1 包为 57/57，0.4.0-alpha.1 Web 宿主已实测交互。1.15.12 仅放开静态版本门禁，不再把未枚举的新版本误报为不兼容。提供 Codex 风格主题与外观设置：8 套浅深双生色板、图标侧栏、最近会话浮层、自定义侧栏 Logo，以及字体、字号、内容宽度和对比度的实时调节；摘要使用宿主原生折叠与“已完成”分组，「显示时间戳」只让时间栏常显，保留 always、hover/focus 与进行中操作的原生图标显隐。图标侧栏与布局共用宿主 DOM 哈希签名，签名失配时相关规则不生效并回退到原生布局；同一时间只启用一个主题插件。",
+    "descriptionEn": "Declared compatibility baseline: >=0.3.0-rc.3 (defaults to forward compatibility for later DSH versions, with no upper bound or enumerated 0.4 prereleases; DSH 0.2.x unsupported, Windows/Linux unverified; the baseline is not per-version certification, and a real host DOM contract break degrades through the existing signature gates while self-check and audit remain available). Read-only audit on the local DSH 0.4.0-alpha.2 desktop build matched 57/57 upstream class names and 17/17 attribute anchors; official npm 0.3.0-rc.3 packages audit at 56/57 (the absent family is the message-feedback button class that rc.3 does not ship), 0.3.0-rc.4 and 0.4.0-alpha.1 at 57/57, and the 0.4.0-alpha.1 Web host was exercised interactively. Version 1.15.12 only opens the static version gate so unenumerated newer versions are no longer rejected. Codex-style theme and appearance studio for DeepSeek Harness: eight paired light/dark palettes, an icon rail, a recent-session flyout, a custom sidebar logo, and live controls for fonts, sizes, content width and contrast; summaries use the host's native turn folding and Completed groups, while Show timestamps keeps timestamp bars visible while preserving native icon visibility for always rows, hover/focus and ongoing actions. The icon rail and layout share host DOM hash signatures; when those signatures no longer match, affected rules stay inert and native layout remains. Enable only one theme plugin at a time.",
+    "repo": "https://github.com/ziyingzhishang/dsh-codex-style",
+    "npm": "@ziyingzhishang/dsh-codex-style",
+    "version": "1.15.12",
+    "category": "ui",
+    "subcategory": "render"
+  },
+  {
     "id": "dsh-completion-guard",
     "name": "完成守卫",
     "nameEn": "Completion Guard",
