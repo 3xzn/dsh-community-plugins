@@ -3836,6 +3836,19 @@
     "subcategory": "reading"
   },
   {
+    "id": "sanmu-skills",
+    "name": "三木科研工作台",
+    "nameEn": "Sanmu Research Skills",
+    "author": "luffysolution-svg",
+    "description": "三木科研 Agent Skills 合集，提供多源学术检索与引文追溯、LaTeX/KaTeX 文档解析转 Markdown 知识库、证据链精读，以及内嵌科研工作台与 24 个统一 MCP 工具。 前置与联网说明：本地检索与解析需 Python 3.10+，部分检索源需 API Key，云端 OCR（MinerU）需 Token 并会把文件上传到第三方云端；首次本地文档解析会在插件数据目录（$DSH_HOME/plugin-data/sanmu-paper-search）自动联网安装 Python（pip >= 范围）与 KaTeX 依赖（可用环境变量 SANMU_NO_AUTO_SETUP=1 关闭自动安装）。",
+    "descriptionEn": "Research Agent Skills bundle with multi-source literature search and citation tracking, LaTeX/KaTeX document-to-Markdown knowledge base builder, evidence-linked paper reading, an embedded research workbench, and 24 unified MCP tools. Prerequisites and network notice: local search and parsing require Python 3.10+; some search providers require API keys, and cloud OCR (MinerU) requires a token and uploads files to a third-party cloud. On first local document parsing, the plugin automatically downloads Python (pip >= ranges) and KaTeX dependencies into its data directory ($DSH_HOME/plugin-data/sanmu-paper-search); set SANMU_NO_AUTO_SETUP=1 to disable auto-setup.",
+    "repo": "https://github.com/luffysolution-svg/sanmu-skills",
+    "npm": "sanmu-skills",
+    "version": "1.13.1",
+    "category": "knowledge",
+    "subcategory": "reading"
+  },
+  {
     "id": "session-chains",
     "name": "交接鏈",
     "nameEn": "Session Chains",
