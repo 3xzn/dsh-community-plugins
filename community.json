@@ -933,6 +933,19 @@
     "subcategory": "api"
   },
   {
+    "id": "dsh-desktop-mobile-remote",
+    "name": "桌面手机连接",
+    "nameEn": "DSH Desktop Mobile Remote",
+    "author": "sidleo",
+    "description": "为 DSH Desktop 补齐官方远程连接设置页（二维码登录、一次性登录链接、配对审批、设备管理）和固定 HTTPS 手机入口，并提供官方远程连接与部署参数的可视化校验表单；复用官方 remoteConnection/deviceHub，不新增独立密码，也不另起 dsh web。需自备固定域名、TLS 证书链与私钥，以及透传 TLS 的原始 TCP 隧道；手机访问的是正在运行的同一个桌面宿主。",
+    "descriptionEn": "Brings DSH's official remote connection into the DSH Desktop window (QR login, one-time login links, pairing approval, device management) plus a fixed HTTPS mobile entry and validated forms for official remote-connection and deployment settings. Reuses the official remoteConnection/deviceHub APIs with no separate password or second dsh web. Requires your own fixed domain, TLS certificate chain and private key, and a raw-TCP tunnel that passes TLS through; the phone reaches the same running desktop host.",
+    "repo": "https://github.com/sidleo/dsh-desktop-mobile-remote",
+    "npm": "dsh-desktop-mobile-remote",
+    "version": "0.1.4",
+    "category": "integration",
+    "subcategory": "remote"
+  },
+  {
     "id": "dsh-dida",
     "name": "滴答清单任务桥",
     "nameEn": "TickTick Task Bridge",
