@@ -291,6 +291,19 @@
     "subcategory": "cleanup"
   },
   {
+    "id": "dsh-arknights-skins",
+    "name": "明日方舟主题皮肤 · 莱茵生命",
+    "nameEn": "Arknights Skins · Rhine Lab",
+    "author": "Nuo-cl",
+    "description": "《明日方舟》莱茵生命 RHINE OS 非官方、非商业同人全局皮肤。立体 ∞ 标志从首页过渡到档案式对话背景，支持明暗模式和减弱动效。多款全局主题可能互相覆盖，建议只启用一款。默认开机动画接管 DSH 加载页，可能与其他开机动画叠加。按 Esc 跳过，或在「设置 → 主题皮肤」中关闭。",
+    "descriptionEn": "RHINE OS is an unofficial, non-commercial Arknights fan theme inspired by Rhine Lab. Its 3D infinity emblem moves from the home screen into dossier-style chats. It supports light and dark modes and reduced motion. Enable one global theme at a time to avoid conflicting styles. By default, the intro takes over the DSH loading screen and may overlap with other startup animations. Press Esc to skip it or turn it off in Settings → Theme Skins.",
+    "repo": "https://github.com/Nuo-cl/dsh-arknights-skins",
+    "npm": "dsh-arknights-skins",
+    "version": "0.4.0",
+    "category": "ui",
+    "subcategory": "render"
+  },
+  {
     "id": "dsh-artifacts",
     "name": "产物架",
     "nameEn": "Artifact Shelf",
