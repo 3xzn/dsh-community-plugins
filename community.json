@@ -1950,6 +1950,19 @@
     "subcategory": "memory"
   },
   {
+    "id": "dsh-memory",
+    "name": "跨会话记忆",
+    "nameEn": "Memory",
+    "author": "TheStreamCode",
+    "description": "跨会话保存精选长期记忆：提供 memory 工具、自动注入全局与当前工作区笔记的精简动态上下文，以及侧边栏 Memory 页用于筛选、编辑、删除和新增；笔记保存在本地，达到上限时覆盖最久未更新的条目。",
+    "descriptionEn": "Curated long-term memory across sessions: adds a memory tool, injects a compact block of global and current-workspace notes as dynamic prompt context, and provides a minimal sidebar Memory page to filter, edit, delete or add notes. Notes stay local, and the least recently updated entries are overwritten when a scope reaches its limit.",
+    "repo": "https://github.com/TheStreamCode/dsh-memory",
+    "npm": "@thestreamcode/dsh-memory",
+    "version": "2.0.0",
+    "category": "knowledge",
+    "subcategory": "memory"
+  },
+  {
     "id": "dsh-memory-engine",
     "name": "记忆引擎",
     "nameEn": "Memory Engine",
