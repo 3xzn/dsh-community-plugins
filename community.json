@@ -2519,6 +2519,19 @@
     "subcategory": "dev"
   },
   {
+    "id": "dsh-pod",
+    "name": "Pod 专家智能体",
+    "nameEn": "Pod",
+    "author": "TheStreamCode",
+    "description": "在本地管理自定义专家智能体与团队：每位专家拥有角色、指令、头像、可选私有记忆和固定模型，可单独持久聊天，也可组成带斜杠命令的团队并由组长通过原生 Agent Teams 与子代理协作；支持可选定时例程。",
+    "descriptionEn": "Manage a local crew of custom expert agents and teams: each expert has a role, instructions, portrait, optional private memory and pinned model, supports persistent direct chats, and can form slash-command teams whose leader coordinates members through native Agent Teams and subagents; includes opt-in scheduled routines.",
+    "repo": "https://github.com/TheStreamCode/dsh-pod",
+    "npm": "@thestreamcode/dsh-pod",
+    "version": "1.5.0",
+    "category": "agent",
+    "subcategory": "preset"
+  },
+  {
     "id": "dsh-policy-brief-draft",
     "name": "政策专报要素核对",
     "nameEn": "Policy Brief Elements Check",
