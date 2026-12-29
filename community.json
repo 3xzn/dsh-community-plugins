@@ -3567,6 +3567,19 @@
     "subcategory": "panel"
   },
   {
+    "id": "dsh-whip-supervisor",
+    "name": "监工鞭策",
+    "nameEn": "Supervisor Whip",
+    "author": "caseclose",
+    "description": "Host-only 运行时行为监工插件（兼容 DSH 0.3.x / 0.4.x；安装后默认 enabled: true 对所有普通主会话生效而非逐会话开启，可在设置页关闭）：由独立监督模型（默认 deepseek-account / deepseek-flash，reasoningEffort: off，遇 UNSUPPORTED_REASONING_EFFORT 自动去掉重试一次；全字段标记 .volatile() 并以 .get() 实时读取，可在插件设置页表单热改或在 cordis.patch.yml 中修改为任意已配置模型；未登录或调用失败时走内置静态回退）结合脱敏现场上下文（用户目标、工具目标/报错、PTC/Code 真实子工具与上次催促记忆）自动匹配中英文生成一句提醒，经 agent.steer() 作为 notice 注入。每次非本地提醒会额外消耗监督模型与主模型两侧的 token/额度或 API 费用。支持 5 种人设与自定义提示词、可选 0-token 一级梯度提醒、反水话检测、步数（默认 2 步）与暂停感知耗时（默认 60s，监听 agent/paused 与 agent/resumed 冻结人工审批等待）双触发、重复调用/连续报错死循环打断（默认阈值 3，支持 tool/ptc-dispatch 内层报错跟踪并对齐 DSH 0.4 账务/等待类工具豁免；步级与死循环共用 30s 冷却），以及 agent/turn-stopping 静默收尾拦截与未解决工具报错 PASS 验收门（均不受步级冷却限制，验收失败 fail-open）；过滤 interrupted 流式中断消息，连续无效 3 次熔断（实质文本清零）、单轮硬上限 12 次，支持中途用户插话重置配额、每轮及 turn-stopping 取消信号透传防跨轮注入与 agent/disposed 回收，跳过 side 会话（默认跳过 subagent，可选开启子代理死循环看门狗），零运行时依赖。",
+    "descriptionEn": "Host-only runtime behavioral supervisor plugin (DSH 0.3.x / 0.4.x; enabled: true by default on all ordinary main sessions rather than per-session opt-in, can be disabled in Settings): an independent supervisor model (defaults to deepseek-account / deepseek-flash with reasoningEffort: off, automatically retrying once without reasoningEffort on UNSUPPORTED_REASONING_EFFORT; all Config fields are .volatile() and read live via .get() so they can be hot-edited in the Settings UI form or cordis.patch.yml; falls back to static text when unavailable or unsigned in) uses sanitized context snapshots (user goal, redacted tool targets/errors, real PTC/code sub-tools, and previous notice memory) with automatic zh/en language matching to inject concise notices via agent.steer(). Each non-local nudge also consumes tokens/quota or API fees on both the supervisor model and extra main-model inference steps. Features 5 persona presets + custom prompt, optional 0-token tier-1 escalation, hollow-filler filtering, dual step (2) + pause-aware elapsed silence (60s, frozen across agent/paused and agent/resumed human-in-the-loop waits) triggers, repeated-call / consecutive-error doom-loop interruption (threshold 3, tracking inner tool/ptc-dispatch outcomes and aligning bookkeeping/wait-poll exemptions with DSH 0.4; step and doom-loop share a 30s cooldown), and agent/turn-stopping silent-end interception plus a PASS-capable unresolved tool-error verification gate (verifyOnToolError enabled by default; neither throttled by step cooldown; verify gate fails open). Ignores interrupted partial assistant messages, circuit-breaks after 3 consecutive silent nudges (reset on substantive text) with a 12-per-turn cap, resets quota on mid-turn user steers, wires per-turn and turn-stopping abort signals into in-flight whips, cleans up on agent/disposed, ignores side sessions (and skips subagents by default unless watchSubagents enables doom-loop-only watchdog), zero runtime dependencies.",
+    "repo": "https://github.com/caseclose/dsh-whip-supervisor",
+    "npm": "dsh-whip-supervisor",
+    "version": "0.3.1",
+    "category": "tools",
+    "subcategory": "model"
+  },
+  {
     "id": "dsh-widget-board",
     "name": "组件看板",
     "nameEn": "Widget Board",
