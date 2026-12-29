@@ -3558,6 +3558,19 @@
     "subcategory": "dev"
   },
   {
+    "id": "dsh-viaim-connector",
+    "name": "viaim 连接器",
+    "nameEn": "viaim connector",
+    "author": "RogerYu",
+    "description": "只读连接 viaim，让 DSH 对照录音转写和已有摘要，追溯决定如何变化，引用原话并起草跟进。",
+    "descriptionEn": "Connect viaim with read-only OAuth so DSH can compare transcripts and summaries, cite changes and draft follow-ups.",
+    "repo": "https://github.com/RogerYu/dsh-viaim-connector",
+    "npm": "dsh-viaim-connector",
+    "version": "1.1.3",
+    "category": "integration",
+    "subcategory": "bridge"
+  },
+  {
     "id": "dsh-vitals",
     "name": "硬件监视",
     "nameEn": "Vitals",
