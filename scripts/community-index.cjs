@@ -13,6 +13,7 @@ const NPM_RE = /^(@[a-z0-9][a-z0-9._-]*\/)?[a-z0-9][a-z0-9._-]*$/
 
 const REQUIRED = ['id', 'name', 'nameEn', 'author', 'repo']
 const OPTIONAL = ['description', 'descriptionEn', 'npm', 'version', 'category', 'subcategory']
+const OVERLAP_LEVELS = ['full', 'partial']
 /** Applied verbatim as `<npm>@<version>`, so only exact SemVer is installable. */
 const SEMVER_RE = /^(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)(?:-[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?(?:\+[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?$/u
 const CATEGORIES = ['ui', 'agent', 'tools', 'knowledge', 'integration', 'security', 'utility']
@@ -87,6 +88,21 @@ function validateEntries(raw) {
       const legal = SUBCATEGORIES[entry.category]
       if (!legal || !legal.includes(entry.subcategory)) {
         throw new Error('community.json: entry ' + entry.id + ' subcategory must be one of ' + legal.join(' / '))
+      }
+    }
+    if (entry.officialOverlap !== undefined) {
+      const ov = entry.officialOverlap
+      if (typeof ov !== 'object' || ov === null || Array.isArray(ov)) {
+        throw new Error('community.json: entry ' + entry.id + ' officialOverlap must be an object')
+      }
+      if (!OVERLAP_LEVELS.includes(ov.level)) {
+        throw new Error('community.json: entry ' + entry.id + ' officialOverlap.level must be one of ' + OVERLAP_LEVELS.join(' / '))
+      }
+      if (!Array.isArray(ov.officialPackages) || ov.officialPackages.length === 0 || !ov.officialPackages.every((p) => typeof p === 'string' && NPM_RE.test(p))) {
+        throw new Error('community.json: entry ' + entry.id + ' officialOverlap.officialPackages must be a non-empty array of valid package names')
+      }
+      if (typeof ov.note !== 'string' || ov.note.trim() === '' || typeof ov.noteEn !== 'string' || ov.noteEn.trim() === '') {
+        throw new Error('community.json: entry ' + entry.id + ' officialOverlap.note and noteEn must be non-empty strings')
       }
     }
   }

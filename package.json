@@ -11,13 +11,14 @@
   "exports": {
     ".": "./lib/index.js",
     "./community.json": "./community.json",
+    "./index.json": "./index.json",
     "./locale/en.json": "./locale/en.json",
     "./locale/zh.json": "./locale/zh.json",
     "./package.json": "./package.json"
   },
   "dsh": {
     "engines": {
-      "dsh": ">=0.3.0-rc.4"
+      "dsh": ">=0.4.0-rc.2"
     },
     "bundle": {
       "patch": "./cordis.patch.yml"
@@ -33,29 +34,31 @@
     "watch": "tsdown --watch",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "community:check": "node scripts/community-index.cjs --check"
+    "community:check": "node scripts/community-index.cjs --check && node scripts/build-market-index.mjs --check",
+    "market-index:build": "node scripts/build-market-index.mjs",
+    "market-index:check": "node scripts/build-market-index.mjs --check"
   },
   "license": "BSD-3-Clause",
   "peerDependencies": {
-    "@deepseek-ai/dsh": ">=0.3.0-rc.4",
+    "@deepseek-ai/dsh": ">=0.4.0-rc.2",
     "react": "^19.3.1"
   },
   "dependencies": {
     "schemastery": "^3.18.0"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "~4.2.1",
-    "@deepseek-ai/dsh-api-remotes": "^0.3.0-rc.4",
-    "@deepseek-ai/dsh-api-session-controller": "^0.3.0-rc.4",
-    "@deepseek-ai/dsh-api-workspace-controller": "^0.3.0-rc.4",
-    "@deepseek-ai/dsh-client-connection": "^0.3.0-rc.4",
-    "@deepseek-ai/dsh-client-locale": "^0.3.0-rc.4",
-    "@deepseek-ai/dsh-client-store": "^0.3.0-rc.4",
-    "@deepseek-ai/dsh-client-ui-primitives": "^0.3.0-rc.4",
-    "@deepseek-ai/dsh-client-ui-renderer": "^0.3.0-rc.4",
-    "@deepseek-ai/dsh-client-ui-settings": "^0.3.0-rc.4",
-    "@deepseek-ai/dsh-client-ui-slots": "^0.3.0-rc.4",
-    "@deepseek-ai/dsh-settings": "^0.3.0-rc.4",
+    "@deepseek-ai/cordis": "~4.3.0",
+    "@deepseek-ai/dsh-api-remotes": "^0.4.0-rc.2",
+    "@deepseek-ai/dsh-api-session-controller": "^0.4.0-rc.2",
+    "@deepseek-ai/dsh-api-workspace-controller": "^0.4.0-rc.2",
+    "@deepseek-ai/dsh-client-connection": "^0.4.0-rc.2",
+    "@deepseek-ai/dsh-client-locale": "^0.4.0-rc.2",
+    "@deepseek-ai/dsh-client-store": "^0.4.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-primitives": "^0.4.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-renderer": "^0.4.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-settings": "^0.4.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-slots": "^0.4.0-rc.2",
+    "@deepseek-ai/dsh-settings": "^0.4.0-rc.2",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^22.20.0",
     "@types/react": "~19.3.2",
@@ -72,6 +75,7 @@
     "lib",
     "cordis.patch.yml",
     "community.json",
+    "index.json",
     "locale",
     "icon.svg"
   ],

@@ -249,7 +249,15 @@
     "npm": "dsh-approve-for-me",
     "version": "0.3.3",
     "category": "security",
-    "subcategory": "policy"
+    "subcategory": "policy",
+    "officialOverlap": {
+      "level": "full",
+      "officialPackages": [
+        "@deepseek-ai/dsh-experimental-auto-review"
+      ],
+      "note": "官方已提供实验性自动复核插件（@deepseek-ai/dsh-experimental-auto-review），可优先评估原生方案。",
+      "noteEn": "An official experimental auto-review plugin (@deepseek-ai/dsh-experimental-auto-review) covers this capability."
+    }
   },
   {
     "id": "dsh-aqua-input-check",
@@ -455,7 +463,15 @@
     "npm": "dsh-auto-review",
     "version": "0.15.5",
     "category": "security",
-    "subcategory": "policy"
+    "subcategory": "policy",
+    "officialOverlap": {
+      "level": "full",
+      "officialPackages": [
+        "@deepseek-ai/dsh-experimental-auto-review"
+      ],
+      "note": "官方已提供实验性自动复核插件（@deepseek-ai/dsh-experimental-auto-review），可优先评估原生方案。",
+      "noteEn": "An official experimental auto-review plugin (@deepseek-ai/dsh-experimental-auto-review) covers this capability."
+    }
   },
   {
     "id": "dsh-bankrec",
@@ -804,7 +820,15 @@
     "npm": "dsh-connectors",
     "version": "0.1.4",
     "category": "integration",
-    "subcategory": "bridge"
+    "subcategory": "bridge",
+    "officialOverlap": {
+      "level": "full",
+      "officialPackages": [
+        "@deepseek-ai/dsh-client-ui-connectors"
+      ],
+      "note": "官方已内置连接器界面（@deepseek-ai/dsh-client-ui-connectors），可优先试用原生实现。",
+      "noteEn": "An official Connectors UI (@deepseek-ai/dsh-client-ui-connectors) provides overlapping functionality."
+    }
   },
   {
     "id": "dsh-construction-doc-check",
@@ -982,7 +1006,15 @@
     "npm": "dsh-desktop-mobile-remote",
     "version": "0.1.4",
     "category": "integration",
-    "subcategory": "remote"
+    "subcategory": "remote",
+    "officialOverlap": {
+      "level": "full",
+      "officialPackages": [
+        "@deepseek-ai/dsh-client-remote-connection"
+      ],
+      "note": "官方已提供远程连接设置界面（@deepseek-ai/dsh-client-remote-connection），可优先评估原生入口。",
+      "noteEn": "The official remote-connection UI (@deepseek-ai/dsh-client-remote-connection) covers this workflow."
+    }
   },
   {
     "id": "dsh-dida",
@@ -1897,7 +1929,15 @@
     "npm": "@wingsky-1/dsh-mcp-manager",
     "version": "0.2.13",
     "category": "tools",
-    "subcategory": "dev"
+    "subcategory": "dev",
+    "officialOverlap": {
+      "level": "full",
+      "officialPackages": [
+        "@deepseek-ai/dsh-mcp-manager"
+      ],
+      "note": "官方已提供 MCP 管理器包（@deepseek-ai/dsh-mcp-manager），可按工作目录需求对比选用。",
+      "noteEn": "An official MCP manager package (@deepseek-ai/dsh-mcp-manager) provides overlapping capabilities."
+    }
   },
   {
     "id": "dsh-mcp-panel",
@@ -1910,7 +1950,16 @@
     "npm": "dsh-mcp-panel",
     "version": "0.6.36",
     "category": "tools",
-    "subcategory": "dev"
+    "subcategory": "dev",
+    "officialOverlap": {
+      "level": "full",
+      "officialPackages": [
+        "@deepseek-ai/dsh-mcp-manager",
+        "@deepseek-ai/dsh-mcp-client"
+      ],
+      "note": "官方已提供 MCP 管理与客户端能力，可按需决定是否继续使用第三方管理面板。",
+      "noteEn": "Official MCP manager and client packages cover overlapping server management needs."
+    }
   },
   {
     "id": "dsh-mcptoon",
@@ -2136,7 +2185,15 @@
     "descriptionEn": "A DSH Notion skill: read and write your Notion workspace via the official REST API - search/read pages as markdown, create/update pages, query/add/update database entries; pure Python stdlib, zero dependencies, cross-platform.",
     "repo": "https://github.com/Zhiyi-Zhao/dsh-notion-skill",
     "category": "integration",
-    "subcategory": "sync"
+    "subcategory": "sync",
+    "officialOverlap": {
+      "level": "full",
+      "officialPackages": [
+        "@deepseek-ai/dsh-notion"
+      ],
+      "note": "官方已提供 Notion 连接器包（@deepseek-ai/dsh-notion），可按场景选择。",
+      "noteEn": "An official Notion connector package (@deepseek-ai/dsh-notion) covers overlapping integration needs."
+    }
   },
   {
     "id": "dsh-novel-fish",
@@ -2568,7 +2625,15 @@
     "npm": "dsh-plugin-upgrader",
     "version": "1.9.3",
     "category": "tools",
-    "subcategory": "dev"
+    "subcategory": "dev",
+    "officialOverlap": {
+      "level": "full",
+      "officialPackages": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ],
+      "note": "官方插件页已提供原生版本与升级区块，可先核对是否仍需额外版本管理面板。",
+      "noteEn": "The official Plugins page now includes a native Versions section covering version upgrades."
+    }
   },
   {
     "id": "dsh-pod",
@@ -3405,7 +3470,16 @@
     "npm": "dsh-talk",
     "version": "0.3.32",
     "category": "ui",
-    "subcategory": "chat"
+    "subcategory": "chat",
+    "officialOverlap": {
+      "level": "full",
+      "officialPackages": [
+        "@deepseek-ai/dsh-experimental-voice-input-bundle",
+        "@deepseek-ai/dsh-experimental-client-ui-voice-input"
+      ],
+      "note": "官方已提供实验性语音输入插件包，可按需与本插件对比选择。",
+      "noteEn": "Official experimental voice-input bundles provide overlapping speech input functionality."
+    }
   },
   {
     "id": "dsh-taskfold",
