@@ -1,0 +1,49 @@
+# Agent Note: 2026-12-29 社区插件登记维护轮
+
+Status: implemented
+
+## Problem
+
+本轮处理 `zhu1090093659/dsh-community-plugins` 的社区插件 PR（起始远端 `main` 基线 `5e4b3f50`、索引 300 条；起始开放 PR 37 个，维护途中新到达的 `#347`、`#348` 两个同范围开放 PR 也纳入处理，合计 39 个候选，结束时 15 个合入、24 个保持开放且全部带当前 head 的 `CHANGES_REQUESTED`）。同轮 `dsh-skins` 的 4 个开放 PR 结论记录在该仓自己的 `2026-12-29-skin-intake-round.md`（提交 `77f1edd`）；`dsh-pet` 与 `dsh-presets` 无开放 PR。
+
+宿主环境发生关键变化：当前线上与本机活跃宿主 DSH 已升级到 `0.4.0-rc.1`（Node v26.13.1），而 12-20 及更早笔记的宿主是 `0.3.0-rc.4`。宿主安装期兼容判定（`dsh-app-boot` `unmetRequirements` + `dsh-plugin-manager` 未豁免即抛 `incompatible-version`）读 `package.json` 顶层 `engines.dsh`（缺失时读 `@deepseek-ai/dsh` 及 `@deepseek-ai/dsh-*` 的 peerDependencies），以 `semver.satisfies('0.4.0-rc.1', range, { includePrerelease: true })` 判定：此前合法的 `^0.3.0-rc.4`、`>=0.3.0-rc.4 <0.4.0-0` 现在都排除 `0.4.0-rc.1`，安装会被直接拒绝。这成为本轮大量旧钉版不能直接合入、但上游已发新版者可用最小索引版本修正对齐的主线。
+
+队列事实：39 个候选均无协作者正式 review，当前账号 `zhu1090093659` 在 22 个起始未评审 PR 与 2 个途中新 PR 上无历史回复，4 个反馈更新 PR（`#290`、`#322`、`#318`、`#316`）有新提交或新反馈，11 个旧 `CHANGES_REQUESTED` PR（`#315`、`#312`、`#309`、`#308`、`#306`、`#305`、`#302`、`#299`、`#297`、`#292`、`#276`）head 未变且评审后无新回复。`Submission policy` 与 `Auto-assign PR reviewers` 的 `pull_request_target` 工作流仍不可靠（`startup_failure`），本轮继续用本地 `scripts/submission-policy.mjs` 对全部作者核验，均为非封禁账号；仓库 ruleset 必需检查只有 `community index gate, typecheck, test and build`，fork `CI` 在作者推送后普遍停在 `action_required`。
+
+## Decision
+
+- **按并发不超过 4 路、每 PR 一个只读子代理滚动深审（共 30 个 PR 深审，11 个无变化旧 CR 主会话只读核查维持），所有评论、review、fork 推送、合并与 Note 由主会话单写者串行执行。** 每个合入 PR 都走完整闭环：在唯一任务 worktree 将 PR head rebase 到最新 `origin/main`（确认相对 `origin/main` 只改 `community.json` 目标条目）→ 应用最小索引修正 → 本地跑全量 CI 等价步骤（`pnpm install --frozen-lockfile --ignore-scripts`、`pnpm community:check`、`node --test scripts/community-index.test.mjs scripts/submission-policy.test.mjs`（21/21）、`pnpm typecheck`、`pnpm test`（8/8）、`pnpm build`）→ 用直接 URL 加 `--force-with-lease=refs/heads/<branch>:<旧head>` 推到贡献者 fork（不改 `origin` 的 url/pushurl）→ 提交 `APPROVED` review → 放行 fork `action_required` CI → 核对必需检查在该新 head 上 `success` 后 `gh pr merge --squash`（不加 `--admin`，不删 fork 分支）。主会话逐份复核了子代理报告与文案（如把 `#316` 过长的 800 字整段重写收窄为只插入默认开启范围与双侧 token 成本的 2 行改动；把 `#334`、`#329` 里默认未开脚本隔离时的 `immediately: true` 与 `dsh.client.inject` 项统一口径为非阻塞建议，只保留真实功能/安全/兼容阻塞）。
+- **合入 15 个 PR（14 个新增条目 + 1 个既有条目版本升级），`community.json` 从 300 条增至 314 条，全部 squash 进入 `origin/main`：**
+  - **直接原样条目（仅 rebase 到最新 main，3 个）**：`#346` `dsh-desktop-mobile-remote@0.1.4`（合并 `790f9bec`，tarball==tag、37/37 测试与宿主 0.4.0-rc.1 隔离集成登录/重启测试过）、`#345` `ds-bot-token-usage@0.1.8`（合并 `ca6abfb7`，29/29 测试过）、`#318` `@ziyingzhishang/dsh-codex-style@1.15.12`（合并 `1c958efc`，上轮 2 项阻塞解决，57/57 类名与 17/17 属性锚点命中宿主 0.4.0-rc.1，隔离无头 Chrome 实测主题切换/持久化/在线禁用清零样式恢复原生布局）。
+  - **最小版本号对齐到已完整评审且兼容宿主的新发布 npm 版（7 个）**：`#322` `dsh-arknights-skins` `0.3.4`→`0.4.0`（合并 `13498cf9`，0.4.0 通过 `^0.4.0-alpha.1` 兼容，469/469 选择器在宿主解析，同人非商业声明齐）、`#340` `dsh-session-overlay` `0.1.23`→`0.1.26` 并同步文案区间（合并 `9d0b8864`；原钉 0.1.23 调了宿主 0.4 已删的 `controller.page()`，不能原样合；0.1.26 用 `events()`、smoke 8 套全过且重建与 tarball 字节一致）、`#336` `@thestreamcode/dsh-translator` `1.2.1`→`1.3.0`（合并 `f60c1be7`）、`#338` `dsh-viaim-connector` `1.1.1`→`1.1.3`（合并 `f89581c9`）、`#333` `@thestreamcode/dsh-pod` `1.4.3`→`1.5.0`（合并 `8e4838c5`）、`#330` `@thestreamcode/dsh-memory` `1.3.0`→`2.0.0`（合并 `70ed20a8`，v1→v2 存储原子迁移与 owner 403/dispose 冒烟过；与 `dsh-memento` 同名中文名记非阻塞）、`#331` `@thestreamcode/dsh-abyssal-whale` `1.8.1`→`1.9.0`（合并 `6cb60330`）。上述 7 个目标新版本 `engines.dsh` 均覆盖 `0.4.0-rc.1`、代码差量已核无新增未披露风险。
+  - **版本对齐或保留原版本并顺手补商店文案披露/纠偏（5 个）**：`#316` `dsh-whip-supervisor@0.3.1`（合并 `a78d0190`，46/46 测试过、前两轮阻塞清零；仅改 description 两行补默认对所有普通主会话开启与监督+主模型双侧 token/费用披露）、`#343` `sanmu-skills@1.13.1`（合并 `3d91c2f5`，只补卡片描述 2 行 Python 3.10+/API Key/MinerU 云上传前置与首次解析自动联网安装 pip/KaTeX 及 `SANMU_NO_AUTO_SETUP=1` 关闭方式）、`#335` `@thestreamcode/dsh-search` `1.2.2`→`1.3.0` 并修正文案（合并 `d5937ce4`，纠正“为 web_fetch 提供搜索源”与“页面管理引擎顺序”两处与代码不符表述，写明需在 Web 搜索设置选用 `quick-search`）、`#332` `@thestreamcode/dsh-muse-code` `0.4.4`→`0.5.0` 并补风险文案（合并 `b9ba9496`，只连 Meta 官方域名、66/66 mock 测试过，沿用已收录订阅 OAuth 插件 `dsh-chatgpt-subscription` 口径，补订阅前置、回环转发及 Meta 条款限制凭据仅限官方客户端的账号受限风险）、`#326` `@beacon-ai-labs/dsh-explore@0.6.21`（合并 `4a9f4bc8`，版本不动，只补卡片描述 2 行 dshapp.ai 外部域名、保存/发布/评论登录、默认匿名基础统计与自动更新及面板关闭方式；专有许可明确授权市场收录与链接安装，市场只发清单不重打包插件代码）。
+- **新提交 `CHANGES_REQUESTED` 13 个（全部保持开放，阻塞原因、证据与修法已写在各 PR review 中）：**
+  - `#290`（`dsh-sixlayer-memory` 2.21.2）：上轮卸载命令注入已验证修复（50 项 mock 与 46 套件全过、正常卸载不误伤），唯一阻塞是 `2.21.2`（也是 npm latest 与上游 main）`engines.dsh` 仍为 `<0.4.0-0` 排除宿主 `0.4.0-rc.1`，需发新版放宽。
+  - `#344`（`dsh-qwenwork-bridge-community` 0.4.2）：仅 Windows/已登录千问办公前置与伪装 `qoderwork/2.1.0` 私有接口 ToS 风险未在商店披露；OSCrypt 主密钥 hex 明文写到硬编码 `~/.dsh/...` 且卸载不删与“不落盘”矛盾；`autoCheckin` 默认开启发 POST 且资格判断漏查字段、热改不取消定时器。
+  - `#341`（Git 条目 `dsh-vice-timeline`）：上游 `e26e17ff` `engines.dsh ^0.3.0-rc.4` 排除宿主 `0.4.0-rc.1`；需放宽后在 0.4.0-rc.1 实装并同步 README/FAQ/locale 版本说明。
+  - `#342`（Git 条目 `dsh-soul`，上游 `2f025c8e`）：隔离 0.4.0-rc.1 冷启动实测 `tools` 服务晚于 `apply` 就绪（约 292ms），`index.js:108` 只同步取一次导致 7 个工具全未注册；文案四类记忆与 HEAD 五种可写类型及实际自动注入不符；工具只能新增新类型而 `decideUpdate`/`decideArchive` 只允许改 `fact` 导致工具闭环断裂。
+  - `#334`（`@thestreamcode/dsh-prompt-enhancer` 1.0.5）：钉版 `engines.dsh` 不支持宿主；1.0.5 与 1.1.0 `client.js` 相同，`state?.legacy?.nodes` 在 0.4 `ChatSnapshot` 上不存在导致上下文恒 `[]`（单测 mock 旧结构掩盖），且文案写“可选使用”实际无开关自动附带。
+  - `#339`（`dsh-inquiry` 1.6.2）：预设 `cordis.patch.yml:129-134` 仍引用宿主 0.4 已删除的 `@deepseek-ai/dsh-workflow-ptc` 和 `dsh-tool-workflow`；与 `standard.patch.yml` 漂移（缺 `progress-updates`、`tool-subagent-*` 嵌套旧组），`standard-drift.mjs` 只认 `.asar` 在非 asar 安装/CI 下漏检导致 `counts.mjs` 失败。
+  - `#329`（`@rainfun/dsh-decision` 2.12.0）：`engines.dsh ^0.3.0-rc.2` 不兼容；默认 `realtimeCheckpoint` 正则在读 `package.json` 等场景误弹确认且无视 Full access（GitHub 后续 release 已修但 npm latest 仍是 2.12.0）；tarball 有 `test/` 漏 `tools/` 导致解包实测 168 过 3 败与 PR 声称 186/0 不符。
+  - `#328`（`dsh-quality-loop` 0.14.1，也是 latest）：`engines.dsh ^0.3.0-rc.4` 不兼容；`verify10.mjs` 默认调 `python` 在只有 `python3` 的 Linux 环境静默降级 `unverified` 并使自带测试与示例失败（设 `QUALITY_PYTHON` 后 35/35 过），商店未写该前置。
+  - `#327`（`dsh-delete-history` 1.0.0；1.0.1 仅放宽 `engines.dsh` 而代码未变）：`fs.rm` 前先 `unpin`/`unarchive`/`detachSession` 且失败回滚只恢复归档导致元数据丢失；绕过宿主 `workspaceRegistry.deleteSession` 与 `sessionPersistence.reserveDeletion` 跨进程锁直接 `fs.rm` 且不清宿主 header 缓存；商店“当前会话受保护”只护当前标签页且漏 JSONL/重启限制。
+  - `#325`（Git 条目 `dsh-pet-garden`）：`engines.dsh` 不兼容；`cordis.patch.yml` `name` 与 `client.js` `__ModuleLoader__.load` id 写成 `@local/dsh-pet-garden` 而包名是 `dsh-pet-garden`，隔离 `pnpm add` Git 实测 `ERR_MODULE_NOT_FOUND` 且浏览器模块 id 对不上；`dsh.client.inject` 漏 locale。
+  - `#323`（Git 条目 `classics-atlas`）：插件包在 `plugins/classics/` 子目录，仓库根无 `package.json`/`cordis.patch.yml`；用宿主 `runPluginCommand` 隔离实测 Git `add` 退出码 0 但生成 `_pnpmPlaceholder` 且 `dsh.profile.bundles` 为空（警告未声明 `dsh.bundle`），商店装上完全不挂载；`REPO_RE` 禁止 `#path:`。建议发 npm 补 `npm`+`version`（方案 A）或把包移到仓库根提交纯 JS 入口（方案 B）。
+  - `#347`（途中新增，`gongwen-skill` 2.36.0→2.40.1）：命令数写 32 实为 33；许可证由 MIT 收紧为 `PolyForm-Noncommercial-1.0.0`（商业含企业内部流程需另购授权）未在商店披露；联网/改环境列表漏了可装 pip 依赖与系统字体的 `repair` 及 `policy-search` 的 Bing/百度兜底；包内 `README.md:652` 对 `v2.40.1` 适用 MIT 还是 PolyForm 表述自相矛盾需发修订版。
+  - `#348`（途中新增，Git 条目 `alflow-workbench`）：隔离商店等价 `dsh plugin add` Git URL 成功但缺 `dsh/server.js` 与 `lib/client.js`（`.gitignore` 排除产物、无 `prepare`、`files` 连源码都排除）无法加载；`src/env/avd.ts:23` `avdName` 未引号拼进 `/bin/sh -c` 可命令注入；另要求 `alflow_merge` 自动 push 与 `alflow_merge_abort` `git reset --hard` 加代码级确认。
+- **11 个无变化的旧 `CHANGES_REQUESTED` PR（`#315`、`#312`、`#309`、`#308`、`#306`、`#305`、`#302`、`#299`、`#297`、`#292`、`#276`）保持原样开放，不合并、不关闭、不重复评论。** 其中 npm 条目版本不可变且 head 未变，原钉版阻塞仍在（如 `#302` 钉 2.2.2 的 `<0.4.0-0` 现亦不兼容宿主）；Git 条目重新核对了上游默认分支 HEAD（`#276` 仍 `cc725d0e`、`#292` 仍 `d465096b`、`#297` 仍 `7ccf6f76`，`#299` 上游 `b20e579d` 的 `engines.dsh` 仍 `<0.3.0-0`），均无消除阻塞的新变化。
+
+## Alternatives considered
+
+- **把 PR 原钉的 `<0.4.0-0` / `^0.3.0` 旧版本直接合入商店。** 否决：宿主 0.4.0-rc.1 安装期会抛 `incompatible-version` 回滚，商店上架即变成装不上的死条目。
+- **对有兼容新版的 PR 一律退回让作者自己改 version，或由维护者直接改上游代码后合并。** 否决：前者把作者已发好版的纯索引过时字段返工推回贡献者多拖一轮；后者违反最小补丁与作者代码边界。只对已完整审查过目标版本 tarball/重建一致性、且 `community.json` 单字段或描述披露差量即可对齐的 PR 做维护者最小索引修正并明确留言；上游代码有 bug 的（如 `#340` 原 0.1.23、TheStreamCode 部分新版及 `#334`）绝不靠改索引掩盖。
+- **把 `immediately: true` 与 `dsh.client.inject` 不完整一刀切列为所有插件的合并硬阻塞。** 否决：源码核对表明 `immediately` 只在非默认 `__unstable_enable_client_isolation` 脚本隔离开启时抛错、默认配置可加载，`dsh.client.inject` 缺失也有模块 `inject` 等待路径（历史合入亦如此）。除导致真实加载失败（如 `#325` 模块 id 本身错位）外统一作非阻塞建议，保持尺度一致。
+- **因 fork CI 未自动跑就直接用 ruleset 豁免合并，或对所有 `CHANGES_REQUESTED` 旧 PR 批量催更/关闭。** 否决：每个合入 PR 都实际推了 rebase/修正后的 head 并等 GitHub 必需检查 `success` 后才 squash；未变化旧 PR 维持开放由贡献者按自己节奏跟进。
+- **提前批准在内容/代码闸门已判阻塞 PR 上的 `action_required` fork CI。** 否决：只在本地全量验证通过、准备合入时才放行必需 CI（延续历次收录轮纪律，避免无效消耗）。
+
+## Consequences
+
+- `dsh-community-plugins` 远端 `main` 收录 15 个 PR，`community.json` 从 300 条增至 314 条，开放 PR 从起始 37 个（加途中 2 个共 39 个）收敛到 24 个，且 24 个开放 PR 全部带有对应当前 head 的 `CHANGES_REQUESTED`（11 个为 12-14 至 12-20 旧 review 复核仍成立，13 个为本轮新 review）。
+- 本篇 Note 以独立提交推入 `dsh-community-plugins` `origin/main`（在 15 个合并提交之上）；主仓 `dsh-web` 需将 `satellites/dsh-community-plugins` 的 gitlink 移到包含全部合并与本 Note 的远端 `main` tip，并在同一个提交里重建 `market/dist` 推到 `origin/dev`（市场 `community` 输入映射本仓根目录 `.`，`community.json` 变更属于内容变更），核对 `deploy-market.yml` 跑绿完成商店上架。`dsh-skins` 本轮 `skins/` 未变，不动其 gitlink。
+- 环境观察（交 owner 知悉，非 PR 代码问题）：本机默认 npmmirror 镜像对部分新 npm 版本同步滞后（如评审时 `dsh-arknights-skins@0.4.0`、`dsh-sixlayer-memory@2.21.2` 在官方 registry 存在而 npmmirror 404/ETARGET），已在相关 PR 评论中作非阻塞提醒；`pull_request_target` 工作流 `startup_failure` 仍需 owner 在平台/账号层面核查，恢复前继续用本地 `submission-policy.mjs` 与 `verify-evidence.mjs` 兜底。
+- 未验证边界：评审机为 Linux，未在 Windows/macOS 桌面壳或运行中的 127.0.0.1:8099 用户 profile 做安装点击实测，未用真实付费模型 Key、第三方 API Key 或 OAuth 账号调线上接口（子代理在隔离 `DSH_HOME`/`HOME` 跑 tarball/源码测试、上游离线套件、宿主真实类集成与部分隔离宿主冷启动/无头 Chrome 探针均已回收）；商店上架后各插件线上 `engines.dsh` 与上游 Git 默认分支后续漂移仍需后续轮次跟踪。
