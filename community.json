@@ -89,6 +89,19 @@
     "subcategory": "render"
   },
   {
+    "id": "ds-bot-token-usage",
+    "name": "DS-Bot Token 用量",
+    "nameEn": "DS-Bot Token Usage",
+    "author": "cyhano",
+    "description": "从 DS-Bot 抽出的 DeepSeek Harness Web Token 用量面板：从 Session 日志并叠加实时辅助模型调用重建小时 Token 账本并保存到本地 SQLite，提供今天按小时、7 天、30 天、12 周、12 个月与自定义范围、按模型堆叠走势、缓存命中率、输出 Token、调用次数、模型排行，以及含占比环图、Token 类型拆分、用途列表与年度活跃热力图的下钻；中英文界面，数据仅通过 DSH 自带的鉴权路由 GET api/token-usage/view 返回。声明兼容 DSH ^0.3.0-rc.4 || ^0.4.0-rc.1。",
+    "descriptionEn": "Token usage dashboard extracted from DS-Bot for DeepSeek Harness Web: rebuilds an hourly token ledger from DSH Session logs and live auxiliary model calls into local SQLite, with today-hourly, 7-day, 30-day, 12-week, 12-month and custom ranges, model-stacked token trends, cache hit rate, output tokens, call counts, model ranking, and model/session drilldowns with share ring, token-kind split, usage purpose and a yearly activity heatmap; Simplified Chinese/English UI, data served only through DSH's authenticated GET api/token-usage/view route. Declares compatibility with DSH ^0.3.0-rc.4 || ^0.4.0-rc.1.",
+    "repo": "https://github.com/cyhano/ds-bot-token-usage",
+    "npm": "ds-bot-token-usage",
+    "version": "0.1.8",
+    "category": "utility",
+    "subcategory": "stats"
+  },
+  {
     "id": "dsh-550c-boot",
     "name": "550C 开机动画",
     "nameEn": "550C Boot Splash",
