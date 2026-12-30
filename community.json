@@ -1585,13 +1585,13 @@
     "name": "问学",
     "nameEn": "Inquiry",
     "author": "3xzn",
-    "description": "问学 2.0.2 换用新版问学内核，提供求索模式、学习视图和跨会话回顾。默认在 $DSH_HOME/storages/dsh-inquiry/ 保存明文 SQLite 本地库，各工作区共享；旧库需离线迁移。反思和整理默认可能额外调用模型；将 reflect、dream 分别设为 false 可关闭。可选 dsh-Go 原生面板需另装桥接。",
-    "descriptionEn": "Inquiry 2.0.2 uses the new Inquiry Core for guided learning and review. By default it keeps a plaintext SQLite library at $DSH_HOME/storages/dsh-inquiry/, shared across workspaces; migrate old libraries offline. Reflection and dream may call models by default; set reflect or dream to false to disable them. The optional dsh-Go panel requires a separate bridge.",
+    "description": "问学 2.0.3 提供求索模式和跨会话回顾，可从学习视图打开 Atlas 核对原话。默认在 $DSH_HOME/storages/dsh-inquiry/ 保存明文 SQLite 本地库，各工作区共享；v6 库需离线迁移。反思和整理默认可能额外调用模型；将 reflect、dream 分别设为 false 可关闭。可选 dsh-Go 原生面板需另装桥接。",
+    "descriptionEn": "Inquiry 2.0.3 supports guided learning, cross-session review and checking original messages in Atlas. By default it keeps a plaintext SQLite library at $DSH_HOME/storages/dsh-inquiry/, shared across workspaces; migrate v6 libraries offline. Reflection and dream may call models by default; set reflect or dream to false to disable them. The optional dsh-Go panel requires a separate bridge.",
     "repo": "https://github.com/3xzn/dsh-inquiry",
     "category": "agent",
     "subcategory": "preset",
     "npm": "dsh-inquiry",
-    "version": "2.0.2"
+    "version": "2.0.3"
   },
   {
     "id": "dsh-invoice-ledger",
