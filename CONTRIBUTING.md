@@ -18,13 +18,18 @@ the family bundle.
    shown to every user and are reviewed as published copy, and `subcategory` is
    accepted only together with a `category`. Omit `npm` when the plugin is not
    published to the registry — the store then installs from `repo`.
-3. Run the gate and the tests before pushing:
+3. Rebuild the tracked `index.json` and run the gate and tests before pushing:
 
    ```sh
    pnpm install
+   pnpm market-index:build
    pnpm community:check
-   node --test scripts/community-index.test.mjs
+   node --test scripts/community-index.test.mjs scripts/submission-policy.test.mjs
    ```
+
+`community:check` runs both `community-index.cjs --check` and
+`build-market-index.mjs --check` (tracked `index.json` drift). Commit the
+regenerated `index.json` together with `community.json`.
 
 The gate rejects malformed registrations: `repo` must be an `https://` URL
 without whitespace or shell metacharacters (the market turns it into a shell
@@ -90,14 +95,23 @@ in a pull request or registration issue.
 
 ## Release
 
-The version is per-repository: it advances here and no longer with the dsh-web
-monorepo. To cut a release, bump `version` in `package.json`, add the matching
-`docs/release-notes/vX.Y.Z.md`, commit both, then push the tag:
+The family release aligns this package to the same `X.Y.Z` as
+`@linxin666/dsh-web-all`, because the aggregate pins this package by exact
+version and its release tests require equality. Publish this satellite before
+the dsh-web release tag: bump `version` in `package.json`, add the matching
+`docs/release-notes/vX.Y.Z.md` (required by `release.yml`), commit both, then
+push `main` and the tag (maintainers with direct-push rights; others via a PR
+merged before tagging the merged commit):
 
 ```sh
+git push origin main
 git tag vX.Y.Z
 git push origin vX.Y.Z
 ```
+
+If publish succeeded but registry propagation or Release creation failed,
+rerun the existing tag via `release.yml` `workflow_dispatch` (`tag` input)
+instead of moving the tag; the workflow skips an already-published version.
 
 The tag is the release switch. `.github/workflows/release.yml` reruns the CI
 gates, refuses to publish when `package.json` disagrees with the tag, publishes

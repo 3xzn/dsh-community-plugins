@@ -12,7 +12,8 @@ pnpm install
 pnpm build
 pnpm test
 pnpm typecheck
-pnpm community:check   # scripts/community-index.cjs --check
+pnpm market-index:build # regenerate tracked index.json from community.json
+pnpm community:check   # community.json contract + index.json drift checks
 ```
 
 ## Rules
@@ -26,6 +27,9 @@ pnpm community:check   # scripts/community-index.cjs --check
   Claims about defaults, permissions, or platform support are checked against the
   upstream plugin's current source before merge. See
   [.agents/notes](.agents/notes/README.md).
+- Developer workflow: for registering, updating, or reviewing index entries,
+  read [dsh-community-plugin-developer](.agents/skills/dsh-community-plugin-developer/SKILL.md)
+  or invoke `/dsh-community-plugin-developer` in a session rooted here.
 - Use Conventional Commits (`feat(community-plugins): ...`, `fix(...)`,
   `docs(...)`). No emoji in code, comments, documentation, or commit messages.
 - The integration branch is `main`.
