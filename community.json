@@ -2764,6 +2764,19 @@
     "subcategory": "api"
   },
   {
+    "id": "dsh-prompt-enhancer",
+    "name": "提示词增强",
+    "nameEn": "Prompt Enhancer",
+    "author": "TheStreamCode",
+    "description": "在输入框中将草稿改写为更清晰、具体的提示词：模型选择器后出现 Enhance 按钮，就地改写且绝不发送消息；自动附带最近最多 10 条对话文本作为上下文，并支持固定改写模型与自定义系统提示词。每次 Enhance 都会把草稿、附带的最近上下文和系统提示词作为普通模型请求发送给所选模型提供方，并消耗该模型的额度。",
+    "descriptionEn": "Rewrite a draft into a clearer, more specific prompt from the composer: an Enhance button after the model selector rewrites text in place without sending. It automatically includes up to the last 10 text messages from the current chat as context, and supports an optional pinned model and an editable system prompt. Each Enhance sends the draft, the included recent context and the system prompt to the selected model provider as a normal model request and consumes that model's quota.",
+    "repo": "https://github.com/TheStreamCode/dsh-prompt-enhancer",
+    "npm": "@thestreamcode/dsh-prompt-enhancer",
+    "version": "1.1.2",
+    "category": "ui",
+    "subcategory": "chat"
+  },
+  {
     "id": "dsh-protest-deadline",
     "name": "质疑与投诉期限核对",
     "nameEn": "Protest Deadline Register Check",

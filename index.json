@@ -6888,6 +6888,42 @@
       ]
     },
     {
+      "name": "@thestreamcode/dsh-prompt-enhancer",
+      "title": {
+        "en": "Prompt Enhancer",
+        "zh": "提示词增强"
+      },
+      "description": {
+        "en": "Rewrite a draft into a clearer, more specific prompt from the composer: an Enhance button after the model selector rewrites text in place without sending. It automatically includes up to the last 10 text messages from the current chat as context, and supports an optional pinned model and an editable system prompt. Each Enhance sends the draft, the included recent context and the system prompt to the selected model provider as a normal model request and consumes that model's quota.",
+        "zh": "在输入框中将草稿改写为更清晰、具体的提示词：模型选择器后出现 Enhance 按钮，就地改写且绝不发送消息；自动附带最近最多 10 条对话文本作为上下文，并支持固定改写模型与自定义系统提示词。每次 Enhance 都会把草稿、附带的最近上下文和系统提示词作为普通模型请求发送给所选模型提供方，并消耗该模型的额度。"
+      },
+      "author": "TheStreamCode",
+      "repository": {
+        "url": "https://github.com/TheStreamCode/dsh-prompt-enhancer"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [
+          "chat"
+        ],
+        "labels": [
+          "community"
+        ],
+        "sortKeys": {
+          "rank": 190
+        }
+      },
+      "versions": [
+        {
+          "version": "1.1.2",
+          "publishTimestamp": 1798502400,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-protest-deadline",
       "title": {
         "en": "Protest Deadline Register Check",
@@ -6910,7 +6946,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 190
+          "rank": 191
         }
       },
       "versions": [
@@ -6946,7 +6982,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 191
+          "rank": 192
         }
       },
       "versions": [
@@ -6982,7 +7018,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 192
+          "rank": 193
         }
       },
       "versions": [
@@ -7018,7 +7054,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 193
+          "rank": 194
         }
       },
       "versions": [
@@ -7054,7 +7090,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 194
+          "rank": 195
         }
       },
       "versions": [
@@ -7090,7 +7126,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 195
+          "rank": 196
         }
       },
       "versions": [
@@ -7126,7 +7162,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 196
+          "rank": 197
         }
       },
       "versions": [
@@ -7162,7 +7198,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 197
+          "rank": 198
         }
       },
       "versions": [
@@ -7198,7 +7234,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 198
+          "rank": 199
         }
       },
       "versions": [
@@ -7234,7 +7270,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 199
+          "rank": 200
         }
       },
       "versions": [
@@ -7270,7 +7306,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 200
+          "rank": 201
         }
       },
       "versions": [
@@ -7306,7 +7342,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 201
+          "rank": 202
         }
       },
       "versions": [
@@ -7342,7 +7378,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 202
+          "rank": 203
         }
       },
       "versions": [
@@ -7378,7 +7414,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 203
+          "rank": 204
         }
       },
       "versions": [
@@ -7414,7 +7450,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 204
+          "rank": 205
         }
       },
       "versions": [
@@ -7450,7 +7486,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 205
+          "rank": 206
         }
       },
       "versions": [
@@ -7486,7 +7522,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 206
+          "rank": 207
         }
       },
       "versions": [
@@ -7522,7 +7558,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 207
+          "rank": 208
         }
       },
       "versions": [
@@ -7558,7 +7594,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 208
+          "rank": 209
         }
       },
       "versions": [
@@ -7594,7 +7630,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 209
+          "rank": 210
         }
       },
       "versions": [
@@ -7630,7 +7666,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 210
+          "rank": 211
         }
       },
       "versions": [
@@ -7666,7 +7702,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 211
+          "rank": 212
         }
       },
       "versions": [
@@ -7702,7 +7738,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 212
+          "rank": 213
         }
       },
       "versions": [
@@ -7738,7 +7774,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 213
+          "rank": 214
         }
       },
       "versions": [
@@ -7774,7 +7810,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 214
+          "rank": 215
         }
       },
       "versions": [
@@ -7810,7 +7846,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 215
+          "rank": 216
         }
       },
       "versions": [
@@ -7846,7 +7882,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 216
+          "rank": 217
         }
       },
       "versions": [
@@ -7882,7 +7918,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 217
+          "rank": 218
         }
       },
       "versions": [
@@ -7918,7 +7954,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 218
+          "rank": 219
         }
       },
       "versions": [
@@ -7954,7 +7990,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 219
+          "rank": 220
         }
       },
       "versions": [
@@ -7990,7 +8026,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 220
+          "rank": 221
         }
       },
       "versions": [
@@ -8026,7 +8062,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 221
+          "rank": 222
         }
       },
       "versions": [
@@ -8062,7 +8098,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 222
+          "rank": 223
         }
       },
       "versions": [
@@ -8098,7 +8134,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 223
+          "rank": 224
         }
       },
       "versions": [
@@ -8134,7 +8170,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 224
+          "rank": 225
         }
       },
       "versions": [
@@ -8170,7 +8206,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 225
+          "rank": 226
         }
       },
       "versions": [
@@ -8206,7 +8242,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 226
+          "rank": 227
         }
       },
       "versions": [
@@ -8242,7 +8278,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 227
+          "rank": 228
         }
       },
       "versions": [
@@ -8278,7 +8314,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 228
+          "rank": 229
         }
       },
       "versions": [
@@ -8314,7 +8350,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 229
+          "rank": 230
         }
       },
       "versions": [
@@ -8350,7 +8386,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 230
+          "rank": 231
         }
       },
       "versions": [
@@ -8386,7 +8422,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 231
+          "rank": 232
         }
       },
       "versions": [
@@ -8422,7 +8458,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 232
+          "rank": 233
         }
       },
       "versions": [
@@ -8458,7 +8494,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 233
+          "rank": 234
         }
       },
       "versions": [
@@ -8494,7 +8530,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 234
+          "rank": 235
         }
       },
       "versions": [
@@ -8530,7 +8566,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 235
+          "rank": 236
         }
       },
       "versions": [
@@ -8566,7 +8602,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 236
+          "rank": 237
         }
       },
       "versions": [
@@ -8602,7 +8638,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 237
+          "rank": 238
         }
       },
       "versions": [
@@ -8638,7 +8674,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 238
+          "rank": 239
         }
       },
       "versions": [
@@ -8674,7 +8710,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 239
+          "rank": 240
         }
       },
       "versions": [
@@ -8710,7 +8746,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 240
+          "rank": 241
         }
       },
       "versions": [
@@ -8747,7 +8783,7 @@
           "official-overlap"
         ],
         "sortKeys": {
-          "rank": 241
+          "rank": 242
         }
       },
       "versions": [
@@ -8783,7 +8819,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 242
+          "rank": 243
         }
       },
       "versions": [
@@ -8819,7 +8855,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 243
+          "rank": 244
         }
       },
       "versions": [
@@ -8855,7 +8891,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 244
+          "rank": 245
         }
       },
       "versions": [
@@ -8891,7 +8927,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 245
+          "rank": 246
         }
       },
       "versions": [
@@ -8927,7 +8963,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 246
+          "rank": 247
         }
       },
       "versions": [
@@ -8963,7 +8999,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 247
+          "rank": 248
         }
       },
       "versions": [
@@ -8999,7 +9035,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 248
+          "rank": 249
         }
       },
       "versions": [
@@ -9035,7 +9071,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 249
+          "rank": 250
         }
       },
       "versions": [
@@ -9071,7 +9107,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 250
+          "rank": 251
         }
       },
       "versions": [
@@ -9107,7 +9143,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 251
+          "rank": 252
         }
       },
       "versions": [
@@ -9142,7 +9178,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 252
+          "rank": 253
         }
       },
       "versions": [
@@ -9178,7 +9214,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 253
+          "rank": 254
         }
       },
       "versions": [
@@ -9214,7 +9250,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 254
+          "rank": 255
         }
       },
       "versions": [
@@ -9250,7 +9286,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 255
+          "rank": 256
         }
       },
       "versions": [
@@ -9286,7 +9322,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 256
+          "rank": 257
         }
       },
       "versions": [
@@ -9322,7 +9358,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 257
+          "rank": 258
         }
       },
       "versions": [
@@ -9358,7 +9394,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 258
+          "rank": 259
         }
       },
       "versions": [
@@ -9394,7 +9430,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 259
+          "rank": 260
         }
       },
       "versions": [
@@ -9430,7 +9466,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 260
+          "rank": 261
         }
       },
       "versions": [
@@ -9466,7 +9502,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 261
+          "rank": 262
         }
       },
       "versions": [
@@ -9502,7 +9538,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 262
+          "rank": 263
         }
       },
       "versions": [
@@ -9538,7 +9574,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 263
+          "rank": 264
         }
       },
       "versions": [
@@ -9574,7 +9610,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 264
+          "rank": 265
         }
       },
       "versions": [
@@ -9610,7 +9646,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 265
+          "rank": 266
         }
       },
       "versions": [
@@ -9646,7 +9682,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 266
+          "rank": 267
         }
       },
       "versions": [
@@ -9682,7 +9718,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 267
+          "rank": 268
         }
       },
       "versions": [
@@ -9718,7 +9754,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 268
+          "rank": 269
         }
       },
       "versions": [
@@ -9754,7 +9790,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 269
+          "rank": 270
         }
       },
       "versions": [
@@ -9790,7 +9826,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 270
+          "rank": 271
         }
       },
       "versions": [
@@ -9826,7 +9862,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 271
+          "rank": 272
         }
       },
       "versions": [
@@ -9862,7 +9898,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 272
+          "rank": 273
         }
       },
       "versions": [
@@ -9898,7 +9934,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 273
+          "rank": 274
         }
       },
       "versions": [
@@ -9934,7 +9970,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 274
+          "rank": 275
         }
       },
       "versions": [
@@ -9970,7 +10006,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 275
+          "rank": 276
         }
       },
       "versions": [
@@ -10005,7 +10041,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 276
+          "rank": 277
         }
       },
       "versions": [
@@ -10041,7 +10077,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 277
+          "rank": 278
         }
       },
       "versions": [
@@ -10077,7 +10113,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 278
+          "rank": 279
         }
       },
       "versions": [
@@ -10113,7 +10149,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 279
+          "rank": 280
         }
       },
       "versions": [
@@ -10149,7 +10185,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 280
+          "rank": 281
         }
       },
       "versions": [
@@ -10185,7 +10221,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 281
+          "rank": 282
         }
       },
       "versions": [
