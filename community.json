@@ -3736,6 +3736,17 @@
     "subcategory": "bridge"
   },
   {
+    "id": "dsh-vice-timeline",
+    "name": "Vice Timeline",
+    "nameEn": "Vice Timeline",
+    "author": "a-big-fish",
+    "description": "在 DeepSeek Harness 原生侧栏旁增加第二列，跨工作区按用户提问时间倒序列出最近对话；提供「今日对话 / 所有对话」、始终保留未读会话的「未读」收件箱、带二次确认的「添加到今日对话 / 移出今日对话」侧键、工作区标签与原生右键会话菜单。未读会话不受日期限制，隔夜或几天前的自动化任务也能在今日视图中找到。",
+    "descriptionEn": "Adds a second column beside the DeepSeek Harness sidebar that lists recent conversations across all workspaces in reverse user-prompt order, with Today and All chats views, an always-present Unread inbox, confirmed Add to Today / Remove actions, workspace labels, and the native right-click session menu. Unread conversations stay available in Today regardless of age, including overnight and multi-day automation tasks.",
+    "repo": "https://github.com/a-big-fish/dsh-vice-timeline",
+    "category": "ui",
+    "subcategory": "panel"
+  },
+  {
     "id": "dsh-vitals",
     "name": "硬件监视",
     "nameEn": "Vitals",
